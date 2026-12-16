@@ -2,7 +2,7 @@
 
 > **Make Data Think**
 
-**Live Demo:** `[LIVE_DEMO_URL_PLACEHOLDER]`
+**Live Demo:** https://2uzhwhxvnvfgzdzddnm7wc.streamlit.app
 
 ---
 
@@ -104,4 +104,5 @@ Place screenshots of the running app in `screenshots/` and link them here:
 
 ## Author
 
-`[AUTHOR_NAME_PLACEHOLDER]`
+**Aryan Raj Singh**  
+GitHub: https://github.com/aaryanraj2601
